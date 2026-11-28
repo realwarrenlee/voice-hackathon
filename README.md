@@ -6,6 +6,20 @@ Ally is a voice companion on the patient’s side during the last few minutes of
 
 This is a hackathon prototype built with React, a Cloudflare Worker, and OpenAI GPT-Live over WebRTC. It includes a keyless scripted preview and a live voice mode.
 
+## Demo screenshots
+
+Ally listens during discharge and tracks four topics before the patient leaves.
+
+![Ally listening with diagnosis, treatment, follow-up, and return precautions awaiting coverage](docs/images/ally-listening.png)
+
+Once the missing instructions are answered, Ally marks the topics heard and reads back a visit recap.
+
+![Ally showing all four topics heard, captured quotes, and the visit recap](docs/images/ally-recap.png)
+
+The downloadable transcript includes the patient's approval, Ally's question, and the doctor's answer.
+
+![Example transcript showing approval, a question about follow-up and warning signs, and the answer](docs/images/ally-transcript.png)
+
 ## Why Ally stands out
 
 Ally’s focus is the moment when a missing instruction can still be clarified by the doctor. A silent screen flag needs someone to notice it and speak up; a summary, recall quiz, or check-in after the visit leaves the patient to seek answers later. Ally turns the missing topic into a spoken question while the doctor is still there to answer.
