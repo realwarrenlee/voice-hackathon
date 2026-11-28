@@ -1,8 +1,16 @@
 # Ally — Discharge Catcher
 
-Ally is a voice companion for the last few minutes of an emergency-room visit. It listens to discharge instructions, tracks four topics with transcript evidence, and asks about anything missing before the patient leaves. Once the gaps are covered, it reads a recap using the captured quotes.
+Ally is a voice companion on the patient’s side during the last few minutes of an emergency-room visit. It listens quietly to discharge instructions, notices when the doctor is wrapping up with something missing, and—with the patient’s permission—asks the doctor out loud, in the room, before the patient leaves. Once the gaps are covered, it reads a recap using the captured quotes.
+
+> Other tools tell you what you missed after you’ve left. Ally asks before you leave.
 
 This is a hackathon prototype built with React, a Cloudflare Worker, and OpenAI GPT-Live over WebRTC. It includes a keyless scripted preview and a live voice mode.
+
+## Why Ally stands out
+
+Ally’s focus is the moment when a missing instruction can still be clarified by the doctor. A silent screen flag needs someone to notice it and speak up; a summary, recall quiz, or check-in after the visit leaves the patient to seek answers later. Ally turns the missing topic into a spoken question while the doctor is still there to answer.
+
+It works on the patient’s behalf: listens first, detects a closing cue, asks permission, then voices the question. GPT-Live supports that listen-then-speak interaction; the app’s coverage matcher and fixed speech templates decide which gaps to ask about. The recap records what was heard after the question has been answered.
 
 ## What it does
 
