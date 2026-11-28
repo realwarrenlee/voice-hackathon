@@ -1,0 +1,46 @@
+{
+  "name": "ally-discharge-catcher",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "scripts": {
+    "dev": "npm run build && wrangler dev --local --port 3000",
+    "build": "vite build && node scripts/build-worker.mjs",
+    "start": "wrangler dev --local --port 3000",
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run format:check && npm run build && npm run typecheck && npm test",
+    "doctor": "node --env-file-if-exists=.env scripts/doctor.ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "clsx": "^2.1.1",
+    "js-tiktoken": "^1.0.21",
+    "lucide-react": "^1.83.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "tailwind-merge": "^3.7.1",
+    "tailwindcss": "^4.3.5",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.12.2",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "esbuild": "^0.28.2",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3",
+    "vite": "^8.4.0",
+    "wrangler": "^4.169.0"
+  }
+}
